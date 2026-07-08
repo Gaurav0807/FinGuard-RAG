@@ -26,7 +26,11 @@ from finguard_rag.exceptions import (
 from finguard_rag.negative_checker import check_negative_constraint
 from finguard_rag.parser import extract_currencies, extract_dates, extract_numbers, parse
 from finguard_rag.validator import validate, validate_safe
-
+from finguard_rag.batch import (
+    BatchResult,
+    ValidationPair,
+    validate_batch,
+)
 __version__ = "0.1.0"
 
 __all__ = [
@@ -40,6 +44,10 @@ __all__ = [
     "extract_currencies",
     # Negative constraints
     "check_negative_constraint",
+    # Batch validation
+    "ValidationPair",
+    "BatchResult",
+    "validate_batch",
     # Audit
     "create_audit_record",
     "serialize_audit",
